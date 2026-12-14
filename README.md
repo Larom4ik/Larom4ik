@@ -8,7 +8,7 @@
 
 <br>
 
-<h3>nedzi &nbsp;/&nbsp; developer &amp; data analyst</h3>
+<h3>nedzi</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cjava%2Cts%2Creact%2Cpostgres%2Cgit%2Cdocker&theme=dark" />
